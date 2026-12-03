@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Klinik Aslan · Dt. Engin Aslan | Randevu ve iletişim</title>
+<meta name="description" content="Klinik Aslan, Gaziosmanpaşa. Gülüş tasarımı, lamina, zirkonyum, implant ve tüm branşlarda diş hekimliği. WhatsApp randevu: 0553 052 73 17">
+<meta name="theme-color" content="#17191D">
+<link rel="canonical" href="https://link.klinikaslan.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Klinik Aslan">
+<meta property="og:title" content="Klinik Aslan · Dt. Engin Aslan">
+<meta property="og:description" content="Randevu, yol tarifi, Instagram ve tüm bağlantılar tek sayfada.">
+<meta property="og:url" content="https://link.klinikaslan.com/">
+<meta property="og:image" content="https://link.klinikaslan.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Klinik Aslan","url":"https://www.klinikaslan.com/","image":"https://link.klinikaslan.com/assets/og.jpg","telephone":"+905530527317",
+"address":{"@type":"PostalAddress","streetAddress":"Merkez Mah. Halitpaşa Cd. No:32/B","postalCode":"34245","addressLocality":"Gaziosmanpaşa","addressRegion":"İstanbul","addressCountry":"TR"},
+"geo":{"@type":"GeoCoordinates","latitude":41.0566365,"longitude":28.9141709},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"19:00"}],
+"sameAs":["https://www.instagram.com/klinikaslan/","https://www.instagram.com/dtenginaslan/","https://www.facebook.com/1291052470761726"]}
+</script>
+<style>
+:root{
+  --krem:#F5F3EF; --koyu:#17191D; --altin:#C5A46D; --altin-k:#9E7F48; --gri:#B8BEC6;
+  --cizgi:#E5E1D9; --metin:#17191D; --soluk:#5E6168; --kart:#FFFFFF;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans); color:var(--metin); background:var(--krem);
+  background-image:linear-gradient(var(--cizgi) 1px,transparent 1px),linear-gradient(90deg,var(--cizgi) 1px,transparent 1px);
+  background-size:90px 90px; background-position:center top;
+  min-height:100vh; line-height:1.45;
+}
+a{color:inherit;text-decoration:none}
+.sayfa{max-width:480px;margin:0 auto;padding:16px 16px calc(28px + env(safe-area-inset-bottom))}
+
+/* Üst panel */
+.ust{
+  position:relative; background:var(--koyu); border-radius:28px; padding:34px 24px 74px; text-align:center; overflow:hidden;
+  box-shadow:0 18px 40px -24px rgba(23,25,29,.55);
+}
+.ust::before{ /* yumuşak sıcak ışık */
+  content:""; position:absolute; inset:-40% -20% auto; height:120%;
+  background:radial-gradient(closest-side,rgba(197,164,109,.22),transparent 70%); pointer-events:none;
+}
+.ust img.logo{position:relative;width:168px;height:auto;display:block;margin:0 auto}
+.ust .alt{position:relative;margin-top:12px;line-height:1.7;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gri)}
+.avatar{
+  position:relative; width:112px; height:112px; margin:-58px auto 0; border-radius:50%;
+  border:3px solid var(--krem); box-shadow:0 0 0 1px var(--altin),0 12px 28px -12px rgba(23,25,29,.5);
+  overflow:hidden; background:#ddd; z-index:2;
+}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.kimlik{text-align:center;margin-top:12px}
+.kimlik h1{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.1;letter-spacing:.01em}
+.kimlik p{margin-top:6px;color:var(--soluk);font-size:14px}
+.puan{
+  display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:7px 14px;border-radius:999px;
+  background:var(--kart);border:1px solid var(--cizgi);font-size:13px;font-weight:600;
+}
+.puan .yildiz{color:var(--altin);letter-spacing:1px}
+.puan small{font-weight:500;color:var(--soluk)}
+
+/* Ana butonlar */
+.ana{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:16px;
+  font-weight:700;font-size:16px;letter-spacing:.01em;transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-koyu{background:var(--koyu);color:#fff;box-shadow:0 10px 24px -14px rgba(23,25,29,.7)}
+.btn-koyu svg{color:var(--altin)}
+.btn-cizgi{background:transparent;border:1.5px solid var(--koyu);color:var(--koyu)}
+.btn:active{transform:scale(.98)}
+@media (hover:hover){.btn:hover{transform:translateY(-1px)}}
+
+/* Link listesi */
+.baslik{
+  display:flex;align-items:center;gap:12px;margin:30px 4px 12px;
+  font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--altin-k);
+}
+.baslik::after{content:"";flex:1;height:1px;background:var(--cizgi)}
+.liste{display:grid;gap:10px}
+.link{
+  display:flex;align-items:center;gap:14px;padding:14px 16px;min-height:68px;border-radius:18px;
+  background:var(--kart);border:1px solid var(--cizgi);transition:border-color .15s ease,transform .15s ease;
+}
+.link:active{transform:scale(.985)}
+@media (hover:hover){.link:hover{border-color:var(--altin)}}
+.ikon{
+  width:42px;height:42px;border-radius:12px;flex:none;display:grid;place-items:center;
+  background:var(--krem);color:var(--koyu);border:1px solid var(--cizgi);
+}
+.ikon svg{width:21px;height:21px}
+.link .yazi{flex:1;min-width:0}
+.link b{display:block;font-size:15.5px;font-weight:700}
+.link .yazi span{display:block;font-size:13px;color:var(--soluk);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.link .ok{color:var(--altin);flex:none}
+.link .ok svg{width:18px;height:18px;display:block}
+
+/* Tedaviler */
+.tedaviler{display:flex;flex-wrap:wrap;gap:8px}
+.tedaviler a{
+  padding:10px 14px;border-radius:999px;background:var(--kart);border:1px solid var(--cizgi);
+  font-size:13.5px;font-weight:600;transition:border-color .15s ease,background .15s ease;
+}
+@media (hover:hover){.tedaviler a:hover{border-color:var(--altin)}}
+.tedaviler a.tum{background:var(--koyu);color:#fff;border-color:var(--koyu)}
+
+/* Bilgi kartı */
+.bilgi{background:var(--kart);border:1px solid var(--cizgi);border-radius:18px;padding:6px 16px}
+.satir{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--cizgi);font-size:14px}
+.satir:last-child{border-bottom:0}
+.satir svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--altin-k)}
+.satir strong{display:block;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soluk);margin-bottom:2px}
+.satir a{text-decoration:underline;text-decoration-color:var(--altin);text-underline-offset:3px}
+
+.alt-bilgi{text-align:center;margin-top:28px;font-size:12px;color:var(--soluk)}
+.alt-bilgi a{text-decoration:underline;text-underline-offset:3px}
+.alt-bilgi .imza{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--koyu);margin-bottom:6px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+:focus-visible{outline:2px solid var(--altin);outline-offset:3px;border-radius:12px}
+</style>
+</head>
+<body>
+<main class="sayfa">
+
+  <header class="ust">
+    <img class="logo" src="assets/logo_altin.svg" alt="Klinik Aslan" width="168" height="89">
+    <div class="alt">Estetik diş hekimliği<br>Gaziosmanpaşa · İstanbul</div>
+  </header>
+  <div class="avatar"><img src="assets/engin.webp" alt="Dt. Engin Aslan" width="112" height="112"></div>
+
+  <section class="kimlik">
+    <h1>Dt. Engin Aslan</h1>
+    <p>Gülüş tasarımı, lamina, zirkonyum, implant<br>ve tüm branşlarda ağız ve diş sağlığı</p>
+    <a class="puan" href="https://www.google.com/maps/place/Estetik+%C4%B0ncim+Gaziosmanpa%C5%9Fa/@41.0566365,28.9141709,17z/data=!4m8!3m7!1s0x14cab085baecafc7:0x1620ca7f984c67f8!8m2!3d41.0566365!4d28.9141709!9m1!1b1?hl=tr" target="_blank" rel="noopener">
+      <span class="yildiz">★★★★★</span> Google 4,9 <small>· 721 yorum</small>
+    </a>
+  </section>
+
+  <div class="ana">
+    <a class="btn btn-koyu" href="https://wa.me/905530527317?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" data-olay="whatsapp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.6c.2-.5.5-.6.8-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c-.1.2-.1.4 0 .5.6 1.1 1.5 2 2.6 2.6.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5v.5c0 .3-.2.7-.6.9-.6.3-1.4.4-2.3.1-2.3-.8-4.1-2.6-4.9-4.9-.3-.9-.2-1.8.1-2.4z"/></svg>
+      WhatsApp'tan randevu al
+    </a>
+    <a class="btn btn-cizgi" href="tel:+905530527317" data-olay="ara">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.2l1.6 4-2 1.3a11 11 0 0 0 4.9 4.9l1.3-2 4 1.6V17a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      Hemen ara · 0553 052 73 17
+    </a>
+  </div>
+
+  <div class="baslik">Bağlantılar</div>
+  <nav class="liste">
+    <a class="link" href="https://www.klinikaslan.com/?utm_source=instagram&amp;utm_medium=link_in_bio&amp;utm_campaign=link_sayfasi" target="_blank" rel="noopener">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span>
+      <span class="yazi"><b>Web sitemiz</b><span>klinikaslan.com</span></span>
+      <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="link" href="https://www.instagram.com/klinikaslan/" target="_blank" rel="noopener">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span>
+      <span class="yazi"><b>Instagram · Klinik Aslan</b><span>@klinikaslan</span></span>
+      <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="link" href="https://www.instagram.com/dtenginaslan/" target="_blank" rel="noopener">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span>
+      <span class="yazi"><b>Instagram · Dt. Engin Aslan</b><span>@dtenginaslan</span></span>
+      <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="link" href="https://www.facebook.com/1291052470761726" target="_blank" rel="noopener">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14.5 8H16V4.5h-2a4 4 0 0 0-4 4V11H8v3.5h2V21h3.5v-6.5H16l.5-3.5h-3V9a1 1 0 0 1 1-1z"/></svg></span>
+      <span class="yazi"><b>Facebook</b><span>Klinik Aslan</span></span>
+      <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="link" href="https://www.google.com/maps/place/Estetik+%C4%B0ncim+Gaziosmanpa%C5%9Fa/@41.0566365,28.9141709,17z/data=!4m6!3m5!1s0x14cab085baecafc7:0x1620ca7f984c67f8!8m2!3d41.0566365!4d28.9141709?hl=tr" target="_blank" rel="noopener" data-olay="yol">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
+      <span class="yazi"><b>Yol tarifi</b><span>Halitpaşa Cd. No:32/B, Gaziosmanpaşa</span></span>
+      <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="link" href="https://www.google.com/maps/place/Estetik+%C4%B0ncim+Gaziosmanpa%C5%9Fa/@41.0566365,28.9141709,17z/data=!4m8!3m7!1s0x14cab085baecafc7:0x1620ca7f984c67f8!8m2!3d41.0566365!4d28.9141709!9m1!1b1?hl=tr" target="_blank" rel="noopener">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg></span>
+      <span class="yazi"><b>Google yorumları</b><span>4,9 ★ · 721 hasta yorumu</span></span>
+      <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="link" href="assets/klinik-aslan.vcf" download data-olay="rehber">
+      <span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><circle cx="12" cy="10" r="2.6"/><path d="M7.8 16.5c.8-1.8 2.3-2.7 4.2-2.7s3.4.9 4.2 2.7"/></svg></span>
+      <span class="yazi"><b>Rehbere kaydet</b><span>Numaramızı telefonunuza ekleyin</span></span>
+      <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v11M7 11l5 5 5-5M5 20h14"/></svg></span>
+    </a>
+  </nav>
+
+  <div class="baslik">Tedavilerimiz</div>
+  <div class="tedaviler">
+    <a href="https://www.klinikaslan.com/gulus-tasarimi" target="_blank" rel="noopener">Gülüş tasarımı</a>
+    <a href="https://www.klinikaslan.com/lamina-veneer" target="_blank" rel="noopener">Lamina kaplama</a>
+    <a href="https://www.klinikaslan.com/zirkonyum-kaplama" target="_blank" rel="noopener">Zirkonyum kaplama</a>
+    <a href="https://www.klinikaslan.com/implant-tedavisi" target="_blank" rel="noopener">İmplant</a>
+    <a href="https://www.klinikaslan.com/all-on-four" target="_blank" rel="noopener">All-on-Four</a>
+    <a href="https://www.klinikaslan.com/dis-beyazlatma" target="_blank" rel="noopener">Diş beyazlatma</a>
+    <a href="https://www.klinikaslan.com/estetik-dolgu-bonding" target="_blank" rel="noopener">Estetik dolgu (bonding)</a>
+    <a href="https://www.klinikaslan.com/pembe-estetik" target="_blank" rel="noopener">Pembe estetik</a>
+    <a href="https://www.klinikaslan.com/ortodonti" target="_blank" rel="noopener">Ortodonti</a>
+    <a href="https://www.klinikaslan.com/protez" target="_blank" rel="noopener">Protez</a>
+    <a href="https://www.klinikaslan.com/kanal-tedavisi" target="_blank" rel="noopener">Kanal tedavisi</a>
+    <a href="https://www.klinikaslan.com/cocuk-dis-hekimligi" target="_blank" rel="noopener">Çocuk diş hekimliği</a>
+    <a class="tum" href="https://www.klinikaslan.com/?utm_source=instagram&amp;utm_medium=link_in_bio&amp;utm_campaign=tedaviler" target="_blank" rel="noopener">Tüm tedaviler →</a>
+  </div>
+
+  <div class="baslik">Ziyaret</div>
+  <div class="bilgi">
+    <div class="satir">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+      <div><strong>Adres</strong>Merkez Mah. Halitpaşa Cd. No:32/B<br>34245 Gaziosmanpaşa / İstanbul</div>
+    </div>
+    <div class="satir">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <div><strong>Çalışma saatleri</strong>Pazartesi – Cumartesi 09:00 – 22:00<br>Pazar 10:00 – 19:00</div>
+    </div>
+    <div class="satir">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.2l1.6 4-2 1.3a11 11 0 0 0 4.9 4.9l1.3-2 4 1.6V17a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      <div><strong>Telefon · WhatsApp</strong><a href="tel:+905530527317">0553 052 73 17</a></div>
+    </div>
+  </div>
+
+  <footer class="alt-bilgi">
+    <div class="imza">Klinik Aslan</div>
+    <p>© <span id="yil">2026</span> Klinik Aslan · <a href="https://www.klinikaslan.com/gizlilik-kvkk" target="_blank" rel="noopener">Gizlilik ve KVKK</a></p>
+  </footer>
+</main>
+<script>document.getElementById('yil').textContent=new Date().getFullYear();</script>
+</body>
+</html>
